@@ -1,0 +1,25 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Local IDE files
+.vs/
+.vscode/
+.idea/
+
+# Generated project files
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+*.pdb
+*.obj
+*.ipch
