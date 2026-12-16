@@ -3,6 +3,7 @@ Binaries/
 DerivedDataCache/
 Intermediate/
 Saved/
+Build/Windows/FileOpenOrder/*.log
 
 # Local IDE files
 .vs/
